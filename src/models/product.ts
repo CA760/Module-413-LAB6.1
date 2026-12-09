@@ -14,6 +14,11 @@ export class Product {
         return this.price * (1 + taxRate);
     }
 }
+<<<<<<< HEAD
 // const item = new Product("sku-1", "laptop", 800);
 // console.log(item.getPriceWithTax(6));
 //# sourceMappingURL=product.js.map
+=======
+const item = new Product("sku-1", "laptop", 800);
+console.log(item.getPriceWithTax(6));
+>>>>>>> 36bcbae2bb1a852ebf3e1d256eef6e518e90fdcc
