@@ -16,4 +16,3 @@ export class Product {
 }
 const item = new Product("sku-1", "laptop", 800);
 console.log(item.getPriceWithTax(6));
-//# sourceMappingURL=product.js.map
